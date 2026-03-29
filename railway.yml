@@ -1,0 +1,15 @@
+# railway.yaml
+# Автоматический деплой на Railway
+
+database:
+  - name: landing-builder-db
+    engine: mongodb
+    version: 7
+
+build:
+  parallel: true
+
+deploy:
+  numReplicas: 1
+  restartPolicyType: Always
+  restartPolicyMaxRetries: 10
